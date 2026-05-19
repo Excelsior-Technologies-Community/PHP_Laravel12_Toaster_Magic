@@ -392,3 +392,7 @@ PHP_Laravel12_Toaster_Magic/
 ---
 
 Your PHP_Laravel12_Toaster_Magic Project is now ready!
+<<<<<<< HEAD
+=======
+
+>>>>>>> development

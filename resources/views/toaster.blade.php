@@ -2,56 +2,50 @@
 
 @section('content')
 
-<div class="min-h-[70vh] flex flex-col items-center justify-center">
+<div class="flex flex-col items-center justify-center min-h-[80vh]">
 
-    <!-- Heading -->
-    <h1 class="text-4xl font-extrabold text-gray-800 mb-3 text-center">
-        🚀 Laravel Toaster Magic
+    <h1 class="text-5xl font-extrabold mb-4 text-center">
+        🚀 Laravel 12 Toaster Magic
     </h1>
 
-    <p class="text-gray-500 mb-10 text-center max-w-xl">
-        Experience modern toast notifications with clean UI and smooth interaction.
-        Click any button below to trigger different types of alerts.
+    <p class="text-gray-300 text-center max-w-2xl mb-12">
+        Modern animated toast notifications using Laravel 12 + Tailwind CSS.
+        Trigger beautiful alerts with smooth UI interactions.
     </p>
 
-    <!-- Card Container -->
-    <div class="bg-white/70 backdrop-blur-lg shadow-xl rounded-2xl p-8 border border-gray-200">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
 
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        <!-- Success -->
+        <a href="/success"
+            class="bg-green-500 hover:bg-green-600 px-8 py-6 rounded-2xl shadow-xl transition transform hover:-translate-y-2 hover:scale-105 text-center">
 
-            <!-- Success -->
-            <a href="/success"
-               class="flex flex-col items-center justify-center bg-green-500 hover:bg-green-600 text-white px-6 py-5 rounded-xl shadow-lg transform hover:-translate-y-1 hover:scale-105 transition duration-300">
-                
-                <span class="text-2xl mb-2">✅</span>
-                <span class="font-semibold">Success</span>
-            </a>
+            <div class="text-4xl mb-2">✅</div>
+            <div class="font-bold">Success</div>
+        </a>
 
-            <!-- Error -->
-            <a href="/error"
-               class="flex flex-col items-center justify-center bg-red-500 hover:bg-red-600 text-white px-6 py-5 rounded-xl shadow-lg transform hover:-translate-y-1 hover:scale-105 transition duration-300">
-                
-                <span class="text-2xl mb-2">❌</span>
-                <span class="font-semibold">Error</span>
-            </a>
+        <!-- Error -->
+        <a href="/error"
+            class="bg-red-500 hover:bg-red-600 px-8 py-6 rounded-2xl shadow-xl transition transform hover:-translate-y-2 hover:scale-105 text-center">
 
-            <!-- Warning -->
-            <a href="/warning"
-               class="flex flex-col items-center justify-center bg-yellow-400 hover:bg-yellow-500 text-white px-6 py-5 rounded-xl shadow-lg transform hover:-translate-y-1 hover:scale-105 transition duration-300">
-                
-                <span class="text-2xl mb-2">⚠️</span>
-                <span class="font-semibold">Warning</span>
-            </a>
+            <div class="text-4xl mb-2">❌</div>
+            <div class="font-bold">Error</div>
+        </a>
 
-            <!-- Info -->
-            <a href="/info"
-               class="flex flex-col items-center justify-center bg-blue-500 hover:bg-blue-600 text-white px-6 py-5 rounded-xl shadow-lg transform hover:-translate-y-1 hover:scale-105 transition duration-300">
-                
-                <span class="text-2xl mb-2">ℹ️</span>
-                <span class="font-semibold">Info</span>
-            </a>
+        <!-- Warning -->
+        <a href="/warning"
+            class="bg-yellow-500 hover:bg-yellow-600 px-8 py-6 rounded-2xl shadow-xl transition transform hover:-translate-y-2 hover:scale-105 text-center">
 
-        </div>
+            <div class="text-4xl mb-2">⚠️</div>
+            <div class="font-bold">Warning</div>
+        </a>
+
+        <!-- Info -->
+        <a href="/info"
+            class="bg-blue-500 hover:bg-blue-600 px-8 py-6 rounded-2xl shadow-xl transition transform hover:-translate-y-2 hover:scale-105 text-center">
+
+            <div class="text-4xl mb-2">ℹ️</div>
+            <div class="font-bold">Info</div>
+        </a>
 
     </div>
 
