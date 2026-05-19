@@ -8,21 +8,37 @@ class ToastController extends Controller
 {
     public function success()
     {
-        return redirect('/toaster')->with('success', 'Operation completed successfully!');
+        return redirect('/toaster')
+            ->with('toast', [
+                'type' => 'success',
+                'message' => 'Operation completed successfully!'
+            ]);
     }
 
     public function error()
     {
-        return redirect('/toaster')->with('error', 'Something went wrong!');
+        return redirect('/toaster')
+            ->with('toast', [
+                'type' => 'error',
+                'message' => 'Something went wrong!'
+            ]);
     }
 
     public function warning()
     {
-        return redirect('/toaster')->with('warning', 'This is a warning message!');
+        return redirect('/toaster')
+            ->with('toast', [
+                'type' => 'warning',
+                'message' => 'This is a warning message!'
+            ]);
     }
 
     public function info()
     {
-        return redirect('/toaster')->with('info', 'This is an informational message!');
+        return redirect('/toaster')
+            ->with('toast', [
+                'type' => 'info',
+                'message' => 'This is an informational message!'
+            ]);
     }
 }
